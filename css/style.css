@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ヘッダー */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: #fffbea;
+  border-bottom: 3px solid transparent;
+}
+
+.header a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.logo {
+  font-family: Impact, "Arial Black", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  font-size: 1.8rem;
+  letter-spacing: 0.08em;
+  color: #0069b0;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-family: Impact, "Arial Black", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  font-size: 1.3rem;
+  letter-spacing: 0.08em;
+}
+
+.nav a:not(.nav-ticket):hover,
+.footer-nav a:hover {
+  color: #0069b0;
+}
+
+.nav .nav-ticket {
+  padding: 2px 20px;
+  background: #e8424a;
+  color: #fff;
+  border-radius: 999px;
+}
+
+.menu-btn {
+  display: none;
+}
+
+/* トップ */
+.hero {
+  padding: 100px 24px;
+  text-align: center;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(255, 210, 63, 0.9), transparent 30%),
+    linear-gradient(#8fd8ff, #fffbea);
+}
+
+.hero h1 {
+  font-family: Impact, "Arial Black", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  font-size: clamp(4rem, 14vw, 9rem);
+  line-height: 1;
+  letter-spacing: 0.04em;
+  color: #fff;
+  text-shadow: 4px 4px 0 #e8424a;
+  margin: 12px 0 24px;
+}
+
+.hero-date {
+  font-family: Impact, "Arial Black", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  font-size: 1.8rem;
+  color: #123a5a;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 32px;
+  padding: 12px 40px;
+  background: #ffd23f;
+  color: #123a5a;
+  font-weight: 700;
+  border-radius: 999px;
+}
+
+/* フッター */
+.footer {
+  padding: 40px 24px;
+  text-align: center;
+  background: #dff4ff;
+  border-top: 3px solid #e8424a;
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin: 16px 0;
+  font-family: Impact, "Arial Black", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  letter-spacing: 0.08em;
+}
+
+.footer a {
+  color: inherit;
+  text-decoration: none;
+}
